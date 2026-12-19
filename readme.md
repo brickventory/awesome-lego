@@ -45,6 +45,7 @@ A curated list of resources and links to LEGO related content.
 - [Mecabricks](https://www.mecabricks.com) - online platform to create virtual 3D LEGO models, also offers an online rendering service
 - [LD4DStudio](http://www.ld4dstudio.nl) - LDraw animation tool by [Roland Melckert](http://www.rolandmelkert.nl)
 - [Brickit](https://brickit.app) - iOS app to recognize bricks with your phones camera 
+- [BrickGPT (brickgpt.online)](https://brickgpt.online/) - Account-based AI service for turning model photos into assembly-style illustrations and videos; outputs are illustrative, not verified buildable or CAD instructions.
 
 ## Books
 
